@@ -7,6 +7,12 @@ public class bai6 {
     double gia, giamgia;
     Scanner sc = new Scanner(System.in);
 
+    public bai6() {
+        ten = "";
+        gia = 0;
+        giamgia = 0;
+    }
+
     public bai6(String ten, double gia, double giamgia) {
         this.ten = ten;
         this.gia = gia;

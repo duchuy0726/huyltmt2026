@@ -6,6 +6,8 @@ public class bai4 {
     String ten;
     double diemToan, diemHoa;
 
+    
+
     public bai4(double diemToan, double diemHoa, String ten) {
         this.ten = ten;
         this.diemToan = diemToan;

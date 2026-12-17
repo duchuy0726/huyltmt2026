@@ -6,16 +6,26 @@ public class bai2 {
     String hoTen, cccD;
     Scanner scan = new Scanner(System.in);
 
-    public void nhap() {
+    public bai2() {
+        hoTen = "";
+        cccD = "";
+    }
+
+    public void VNID(String hoTen, String cccD) {
+        this.hoTen = hoTen;
+        this.cccD = cccD;
+    }
+
+    void nhap() {
         System.out.print("Nhap ho ten: ");
         this.hoTen = scan.nextLine();
         System.out.print("Nhap so CCCD: ");
         this.cccD = scan.nextLine();
     }
 
-    public void xuat() {
-        System.out.println("Ho ten: " + hoTen);
-        System.out.println("So CCCD: " + cccD);
+    void xuat() {
+        System.out.println("Ho ten: " + this.hoTen);
+        System.out.println("So CCCD: " + this.cccD);
     }
 
     public static void main(String[] args) {
